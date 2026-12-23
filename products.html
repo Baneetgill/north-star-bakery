@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home">
+      <img src="media/bakery-logo_c.png"
+         alt="North Star Bakery logo with a loaf and wheat" width="140">
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html"
+            aria-current="page">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact &amp; Preorders</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="main-content" class="products-page">
+    <div class="page-intro">
+      <h1>Our bakery products</h1>
+    <p>Enjoy something fresh for breakfast, dinner, or a special event.
+      Prices below are sample ranges for this website project.</p>
+    </div>
+    <section class="panel product-tools" id="product-tools" hidden aria-labelledby="favorites-heading">
+      <div>
+        <label for="category-filter">Show products</label>
+        <select id="category-filter">
+          <option value="all">All products</option>
+          <option value="bread">Breads</option>
+          <option value="pastry">Pastries and cookies</option>
+          <option value="cake">Cakes</option>
+        </select>
+      </div>
+      <div>
+        <h2 id="favorites-heading">Your saved favorites</h2>
+        <p id="favorites-summary" role="status">No favorites saved yet.</p>
+        <p id="storage-status" class="storage-status" role="status"></p>
+        <a id="favorites-preorder" class="button" href="contact.html?favorites=1" hidden>Use favorites in a preorder</a>
+      </div>
+    </section>
+    <div class="product-list">
+    <section class="product-card" data-product="bread">
+      <h2>Breads</h2>
+      <img class="product-image" src="media/bakery-bread_c.png" width="280"
+           alt="Golden and crusty artisan bread loaves in a display">
+      <p><strong>$5–$10 per loaf.</strong> Choose from country bread, sourdough,
+        and other rotating loaves.</p>
+      <figure>
+        <img src="media/bakery-signature-loaf_c.png" width="220"
+             alt="Round, flour-dusted loaf resting on a cloth">
+        <figcaption>Signature Loaf: a rustic, crusty country bread
+          made for sharing.</figcaption>
+      </figure>
+      <button class="favorite-button" type="button" data-favorite="bread" aria-pressed="false" hidden>Save Breads</button>
+    </section>
+    <section class="product-card" data-product="pastry">
+      <h2>Pastries and cookies</h2>
+      <img class="product-image" src="media/bakery-feature-small_c.png" width="1200" height="1200" alt="Assorted cookies on display">
+      <p><strong>$2–$5 each.</strong> Choose a buttery pastry, a cookie, or a
+        seasonal sweet to enjoy with your morning coffee.</p>
+      <button class="favorite-button" type="button" data-favorite="pastry" aria-pressed="false" hidden>Save Pastries and cookies</button>
+    </section>
+    <section class="product-card" data-product="cake">
+      <h2>Cakes</h2>
+      <p><strong>$25–$60 per cake.</strong> Ask about flavors and sizes for birthdays,
+        gatherings, and office celebrations.</p>
+      <p><a class="button" href="contact.html">Ask about availability or preorder</a></p>
+      <button class="favorite-button" type="button" data-favorite="cake" aria-pressed="false" hidden>Save Cakes</button>
+    </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+    <p>&copy; 2026 North Star Bakery</p>
+    <p><a href="contact.html">Contact North Star Bakery</a></p>
+    </div>
+  </footer>
+</body>
+</html>

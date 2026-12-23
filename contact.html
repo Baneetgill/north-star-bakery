@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and Preorders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home">
+      <img src="media/bakery-logo_c.png"
+         alt="North Star Bakery logo with a loaf and wheat" width="140">
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html"
+            aria-current="page">Contact &amp; Preorders</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="main-content" class="contact-page">
+    <h1>Contact and preorders</h1>
+    <div class="contact-layout">
+    <section class="visit panel">
+      <h2>Visit the bakery</h2>
+      <p>Minneapolis, Minnesota (sample location).</p>
+      <p>Tuesday–Saturday: 7 a.m.–4 p.m.; Sunday: 8 a.m.–1 p.m.
+        Closed Monday (sample hours).</p>
+    </section>
+    <section class="request panel">
+      <h2>Preorder or send an inquiry</h2>
+      <p>Fields marked (required) must be completed. This sample form
+        demonstrates validation only; it does not send orders.
+        Please use sample information when testing.</p>
+      <p id="prefill-message" class="form-status" role="status" hidden></p>
+      <form id="request-form" action="contact.html" method="get">
+        <fieldset>
+          <legend>Your contact information</legend>
+          <p>
+            <label for="name">Full name (required)</label><br>
+            <input type="text" id="name" name="name" required aria-describedby="name-error">
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="email">Email address (required)</label><br>
+            <input type="email" id="email" name="email" required aria-describedby="email-error">
+            <span class="field-error" id="email-error" aria-live="polite"></span>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Request details</legend>
+          <p>
+            <label for="request">Request type (required)</label><br>
+            <select id="request" name="request" required aria-describedby="request-error">
+              <option value="">Choose a request type</option>
+              <option value="preorder">Preorder</option>
+              <option value="question">General question</option>
+            </select>
+            <span class="field-error" id="request-error" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="pickup">Preferred pickup date (for preorders)</label>
+            <br>
+            <input type="date" id="pickup" name="pickup" aria-describedby="pickup-error">
+            <span class="field-error" id="pickup-error" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="details">Item details or question (required)</label>
+            <br>
+            <textarea id="details" name="details" rows="4" cols="28"
+                      required aria-describedby="details-error"></textarea>
+            <span class="field-error" id="details-error" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="allergies">Allergy notes (optional)</label><br>
+            <textarea id="allergies" name="allergies"
+                      rows="3" cols="28"></textarea>
+          </p>
+        </fieldset>
+        <p><button type="submit">Submit request (demo)</button></p>
+        <p id="form-status" class="form-status" role="status" hidden></p>
+      </form>
+    </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+    <p>&copy; 2026 North Star Bakery</p>
+    <p><a href="contact.html">Contact North Star Bakery</a></p>
+    </div>
+  </footer>
+</body>
+</html>
